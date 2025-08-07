@@ -1,0 +1,114 @@
+@charset "UTF-8";
+/*author: meenakchi
+    date:   7/8/2024
+    class:  DIT/1a/05
+    file:   css code for SP acheivements page*/
+
+/*styling the header image*/
+header img{
+    width:100%;
+}
+
+  body {
+    background-color: #ffffff;
+  }
+/*fun facts about sp card that gives a hover effecct*/
+  .card {
+    transition: transform 0.3s ease;
+    
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .card-title {
+    color: #333;
+    font-weight: bold;
+    font-size: small;
+  }
+
+  .card-text {
+    color: #666;
+    font-size: small;
+  }
+/*-----------------------------------------------------------------styling the carousel section----------------------------*/
+.carousel-inner img{
+    max-width: 600px;
+    object-fit:cover ;
+    height: 600px;
+}
+
+.carousel{
+  max-width: 600px;
+    
+  margin: 0 auto; 
+}
+/* the carousel border */ 
+.carousel-inner{
+  border: rgb(255, 20, 20)  20px;
+  border-style: ridge;
+}
+/* setting sizes for the images inside the carousel  */
+.carousel-item img{
+  width : 100%;
+  height:100%;
+  object-fit: cover;
+}
+
+.container img {
+  width: 100%;
+  z-index: -2;
+}
+
+/*----------------------------------------------------------styling my cards below the hover --------------------------*/
+/* the red color container */
+.services-container{
+  width: 80%;
+  margin: 0;
+  height: 200px;
+  padding: 20px 0;
+  background-color: rgb(245, 80, 80); 
+  position: relative;
+  border-radius: 10px;
+}
+
+/* the h2 class*/
+.services-header {
+  margin-bottom: 20px;
+  text-align: center;
+}
+/* the three cards grouped together to ensure it is responsive*/
+.services-cards {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  left: 20px;
+  right: 0;
+}
+/* styling the cards*/
+.cards {
+  flex: 0 0 auto;
+  width: 300px; 
+  padding: 20px;
+  height: 150px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+/* styling the text inside the cards*/
+.cards p{
+  font-size:small;
+}
+
+/* styling the container below the first one */
+.services-container1 {
+  margin: 90px;
+  background-color: rgb(245, 80, 80);
+  width: 80%;
+  height: 200px;
+  padding: 80px;
+  position: relative;
+  border-radius: 10px;
+}
+

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--author: meenakchi
+    date:   7/8/2024
+    class:  DIT/1a/05
+    file:   html code for my form page-->
+
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href="../css/index3.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Montaga&display=swap" rel="stylesheet">
+    <script src="../jscodes/code.js" defer></script>
+    <title>SP70</title>
+</head>
+
+
+<body>
+    <!--navigation bar with logo-->
+<!--BSfeature navigation element(nav bar)-->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="#">
+           <img src="../graphicfiles/sp-logo.png" alt="logo" width="150" height="30">
+       </a>
+  <div class="container">
+      
+       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+           <span class="navbar-toggler-icon"></span>
+       </button>
+       <div class="collapse navbar-collapse" id="navbarNav">
+           <ul class="navbar-nav ms-auto">
+               <li class="nav-item"><a class="nav-link" href="index.html">About SP70!</a></li>
+               <li class="nav-item"><a class="nav-link" href="index2.html">Acheivements</a></li>
+               <li class="nav-item"><a class="nav-link" href="index3.html">Messages!</a></li>
+           </ul>
+       </div>
+   </div>
+</nav>
+<header>
+<h1>Write your messages here!</h1>
+</header>
+    <!--form element -->
+    <form id="messageForm">
+            <div class="container1">
+                    <div class="row">
+                        <!--code for full name input-->
+                        <div class="form-group col-md-6">
+                            <label for="name">Full name</label>
+                            <input id="name" name="fullName" class="form-control form-control-sm" type="text" placeholder="Enter your full name" >
+                        </div>
+                        <!--code for email input-->
+                        <div class="form-group col-md-6">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" class="form-control form-control-sm" type="email" placeholder="Enter your email" >
+                        </div>
+                        <!--code for phone number-->
+                        <div class="form-group col-md-6">
+                            <label for="phone">Phone no.</label>
+                            <input id="phone" name="phone" class="form-control form-control-sm" type="tel" placeholder="Enter your phone number (opt..)">
+                        </div>
+                        <!--radio button input-->
+                        <div class="form-group col-md-6">
+                            <label>I am..</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="userType" id="inlineRadio1" value="student" >
+                                <label class="form-check-label" for="inlineRadio1">A student in SP!</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="userType" id="inlineRadio2" value="lecturer">
+                                <label class="form-check-label" for="inlineRadio2">A lecturer in SP!</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="userType" id="inlineRadio3" value="public">
+                                <label class="form-check-label" for="inlineRadio3">Part of public</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group col-md-6">
+                            <label for="message">Your Message/wish..</label>
+                            <textarea id="message" name="message" class="form-control form-control-sm" rows="3" placeholder="Enter your message"></textarea>
+                        </div>
+                        
+                        <div class="col-12 mt-3"><br><br>
+                            <button class="btn btn-primary" type="submit">Submit!</button>
+                        </div>
+                    </div>
+                </div>
+    </form>
+         
+    <!-- Trigger/Open The Modal -->
+     <div class="buttonstyle">
+<button id="myBtn" class="btn btn-light">want to know more?</button>
+     </div>
+<!-- The Modal -->
+<div id="myModal" class="modal">
+
+  <!-- Modal content -->
+  <div class="modal-content">
+    <div class="close">&times;</div><!--&times; allows modal to be closed. the x button-->
+    <p>We want you. Yes you, to be a part of SP 70 celebrations!
+    Your meaningful messages for singapore poly 70th anniversary, will be very much appreciated. it will be posted on the SP instagram page as well to thank you all!</p>
+  </div>
+       
+    </form>
+            <div class="resultcontainer" id="formResult" style="display:none;">
+                <h3>Thank you for your submission!</h3>
+                <p>Here's what you have keyed in:</p>
+                <div id="submissionDetails"></div>
+            </div>
+</div>
+ <!-- Footer-->
+  <footer>
+    <div class="footercls">
+        <p> 2024 SP 70 CA2 meena's website.</p>
+    </div>
+</footer> 
+  </body>
+  
+</html>

@@ -1,0 +1,203 @@
+@charset "UTF-8"; 
+
+/*author: meenakchi
+    date:   7/8/2024
+    class:  DIT/1a/05
+    file:   css code for my landing page*/
+
+/*-----------------------------------------styling my header-- text and image---------------------------------------------------*/
+
+header img{
+    position: relative;
+    width:100%;
+    height: 800px;
+    filter:brightness(50%);
+    z-index:1;
+   
+}
+header p{
+    margin-left: 40px;
+    font-size: 60px;
+    color: white;
+    top:200px;
+    z-index: 3;
+    position:absolute;
+    font-family:"Abril Fatface", serif;
+}
+
+  
+
+/*-------------------------------------------------cards and the transition effects---------------------------------------------*/
+.card{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.heartwarming h6{
+    text-align: center;
+    text-align-last: center;
+    font-size:large
+    
+}
+
+.heartwarming p{
+    text-align: center;
+    text-align-last: center;
+    
+}
+.cardtext{
+  text-align: right;
+}
+
+/*------------------div class content- the words beside the pictures ------------------------------------------------------*/
+
+.content1, .content4{
+    color: rgb(0, 0, 0) ;
+    width: 700px;
+    height: 410px;
+    padding: 95px;
+    font-size:large;
+    overflow: hidden;
+    
+}
+
+.content2 , .content3{
+    color: rgb(0, 0, 0);
+    width: 700px;
+    height: 320px;
+    padding: 70px;
+    font-size:large;
+    overflow: hidden;
+}
+
+/* picture and notes styling*/
+.row img {
+  z-index: 1;
+}
+
+ /*------------------------------------------------------------------------------------------------------------------ */
+ /*----------------------------styling the countdown timer ----------------------------------------------------*/
+ #clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 550px; 
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;  
+  background-color: rgba(0, 0, 0, 0.134); 
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#date, #wday, #time {
+  margin: 0 10px;
+ font-size: 40px;
+  font-family:"Abril Fatface", serif; 
+  text-align: center;
+   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+#time {
+  font-size: 1.2em;
+}
+
+/*---------------------------------------------------timeline css code-------------------------------------------------*/
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: #000000;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  
+}
+
+.timeline-item {
+  padding: 10px 40px;
+  position: relative;
+  background-color: inherit;
+  width: 50%;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  left: 50%;
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  right: -17px;
+  background-color:  rgb(237, 64, 64);
+  border: 4px solid #ffffff;
+  top: 15px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.left::before {
+  content: " ";
+  height: 0;
+  position: absolute;
+  top: 22px;
+  width: 0;
+  z-index: 1;
+  right: 30px;
+  border: medium solid rgb(241, 30, 30);
+  border-width: 10px 0 10px 10px;
+  border-color: transparent transparent transparent white;
+}
+
+.right::before {
+  content: " ";
+  height: 0;
+  position: absolute;
+  top: 22px;
+  width: 0;
+  z-index: 1;
+  left: 30px;
+  border: medium solid rgb(252, 74, 74);
+  border-width: 10px 10px 10px 0;
+  border-color: transparent rgb(29, 4, 4) transparent transparent;
+}
+
+.right::after {
+  left: -16px;
+}
+
+.timeline-content {
+  padding: 20px 30px;
+  background-color: rgb(237, 64, 64);
+  position: relative;
+  border-radius: 6px;
+}
+/*----------------------------------------------styling the show or hide button ------------------------------------------------*/
+.toggle-description {
+  background-color: rgb(255, 255, 255);
+  border-radius: 30px
+}
+/*---------------------------------------------the image on top of the footer-------------------------------------------*/
+.img img {
+   margin-left: 550px;
+}
